@@ -1,0 +1,8 @@
+# dataset (diunduh sendiri dari Kaggle)
+Dataset/PlantVillage
+data/
+# file otomatis
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.pyc
